@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Bibliotheksverwaltung/BibliotheksverwaltungDTOs.csproj" Id="54bdeff0-61dd-494d-9521-76e72d9e37c8" />
+  <Project Path="BibliotheksverwaltungInterface/BibliotheksverwaltungInterface.csproj" Id="214ee955-8656-453e-900c-d967a3c25bc9" />
+  <Project Path="BibliotheksverwaltungsGUI/BibliotheksverwaltungsGUI.csproj" Id="2a2a2848-fe2d-49f4-8e51-3bdb3310f470" />
+  <Project Path="BibliotheksverwaltungsWCFServer/BibliotheksverwaltungsWCFServer.csproj" Id="3e4b134f-40d5-49db-9c9c-ce75f737cc70" />
+</Solution>

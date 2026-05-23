@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "GUI+Server",
+    "Projects": [
+      {
+        "Path": "BibliotheksverwaltungsGUI\\BibliotheksverwaltungsGUI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BibliotheksverwaltungsWCFServer\\BibliotheksverwaltungsWCFServer.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

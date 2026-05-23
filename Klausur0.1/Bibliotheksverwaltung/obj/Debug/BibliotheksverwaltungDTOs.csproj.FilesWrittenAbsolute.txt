@@ -1,0 +1,7 @@
+/opt/Nextcloud(khairalla-code)/Nextcloud/SSD_SAMSUNG/Work/Lehre/.NET/CSHAR_IT0725_Klausur/Abgaben/Radowski/CSHAR_IT0725_Klausur/Klausur0.1/Bibliotheksverwaltung/obj/Debug/.NETFramework,Version=v4.7.2.AssemblyAttribute.cs
+/opt/Nextcloud(khairalla-code)/Nextcloud/SSD_SAMSUNG/Work/Lehre/.NET/CSHAR_IT0725_Klausur/Abgaben/Radowski/CSHAR_IT0725_Klausur/Klausur0.1/Bibliotheksverwaltung/bin/Debug/Bibliotheksverwaltung.dll.mdb
+/opt/Nextcloud(khairalla-code)/Nextcloud/SSD_SAMSUNG/Work/Lehre/.NET/CSHAR_IT0725_Klausur/Abgaben/Radowski/CSHAR_IT0725_Klausur/Klausur0.1/Bibliotheksverwaltung/bin/Debug/Bibliotheksverwaltung.pdb
+/opt/Nextcloud(khairalla-code)/Nextcloud/SSD_SAMSUNG/Work/Lehre/.NET/CSHAR_IT0725_Klausur/Abgaben/Radowski/CSHAR_IT0725_Klausur/Klausur0.1/Bibliotheksverwaltung/bin/Debug/Bibliotheksverwaltung.dll
+/opt/Nextcloud(khairalla-code)/Nextcloud/SSD_SAMSUNG/Work/Lehre/.NET/CSHAR_IT0725_Klausur/Abgaben/Radowski/CSHAR_IT0725_Klausur/Klausur0.1/Bibliotheksverwaltung/obj/Debug/Bibliotheksverwaltung.dll
+/opt/Nextcloud(khairalla-code)/Nextcloud/SSD_SAMSUNG/Work/Lehre/.NET/CSHAR_IT0725_Klausur/Abgaben/Radowski/CSHAR_IT0725_Klausur/Klausur0.1/Bibliotheksverwaltung/obj/Debug/Bibliotheksverwaltung.dll.mdb
+/opt/Nextcloud(khairalla-code)/Nextcloud/SSD_SAMSUNG/Work/Lehre/.NET/CSHAR_IT0725_Klausur/Abgaben/Radowski/CSHAR_IT0725_Klausur/Klausur0.1/Bibliotheksverwaltung/obj/Debug/Bibliotheksverwaltung.pdb

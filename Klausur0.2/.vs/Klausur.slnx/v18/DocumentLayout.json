@@ -1,0 +1,293 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2A2848-FE2D-49F4-8E51-3BDB3310F470}|BibliotheksverwaltungsGUI\\BibliotheksverwaltungsGUI.csproj|C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\bibliotheksverwaltungsgui\\frmbibliothek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2A2848-FE2D-49F4-8E51-3BDB3310F470}|BibliotheksverwaltungsGUI\\BibliotheksverwaltungsGUI.csproj|solutionrelative:bibliotheksverwaltungsgui\\frmbibliothek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2A2848-FE2D-49F4-8E51-3BDB3310F470}|BibliotheksverwaltungsGUI\\BibliotheksverwaltungsGUI.csproj|c:\\users\\it072521\\klausur\\cshar_it0725_klausur\\klausur0.2\\bibliotheksverwaltungsgui\\frmbibliothek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A2A2848-FE2D-49F4-8E51-3BDB3310F470}|BibliotheksverwaltungsGUI\\BibliotheksverwaltungsGUI.csproj|solutionrelative:bibliotheksverwaltungsgui\\frmbibliothek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4B134F-40D5-49DB-9C9C-CE75F737CC70}|BibliotheksverwaltungsWCFServer\\BibliotheksverwaltungsWCFServer.csproj|c:\\users\\it072521\\klausur\\cshar_it0725_klausur\\klausur0.2\\bibliotheksverwaltungswcfserver\\wcfservice\\bibliothekswcfservice.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4B134F-40D5-49DB-9C9C-CE75F737CC70}|BibliotheksverwaltungsWCFServer\\BibliotheksverwaltungsWCFServer.csproj|solutionrelative:bibliotheksverwaltungswcfserver\\wcfservice\\bibliothekswcfservice.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4B134F-40D5-49DB-9C9C-CE75F737CC70}|BibliotheksverwaltungsWCFServer\\BibliotheksverwaltungsWCFServer.csproj|C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\bibliotheksverwaltungswcfserver\\data\\bibliothekcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4B134F-40D5-49DB-9C9C-CE75F737CC70}|BibliotheksverwaltungsWCFServer\\BibliotheksverwaltungsWCFServer.csproj|solutionrelative:bibliotheksverwaltungswcfserver\\data\\bibliothekcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4B134F-40D5-49DB-9C9C-CE75F737CC70}|BibliotheksverwaltungsWCFServer\\BibliotheksverwaltungsWCFServer.csproj|C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\bibliotheksverwaltungswcfserver\\queryservice\\buchqueryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4B134F-40D5-49DB-9C9C-CE75F737CC70}|BibliotheksverwaltungsWCFServer\\BibliotheksverwaltungsWCFServer.csproj|solutionrelative:bibliotheksverwaltungswcfserver\\queryservice\\buchqueryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4B134F-40D5-49DB-9C9C-CE75F737CC70}|BibliotheksverwaltungsWCFServer\\BibliotheksverwaltungsWCFServer.csproj|c:\\users\\it072521\\klausur\\cshar_it0725_klausur\\klausur0.2\\bibliotheksverwaltungswcfserver\\queryservice\\ausleiherqueryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4B134F-40D5-49DB-9C9C-CE75F737CC70}|BibliotheksverwaltungsWCFServer\\BibliotheksverwaltungsWCFServer.csproj|solutionrelative:bibliotheksverwaltungswcfserver\\queryservice\\ausleiherqueryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2A2848-FE2D-49F4-8E51-3BDB3310F470}|BibliotheksverwaltungsGUI\\BibliotheksverwaltungsGUI.csproj|C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\bibliotheksverwaltungsgui\\controller\\bibliothekcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2A2848-FE2D-49F4-8E51-3BDB3310F470}|BibliotheksverwaltungsGUI\\BibliotheksverwaltungsGUI.csproj|solutionrelative:bibliotheksverwaltungsgui\\controller\\bibliothekcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2A2848-FE2D-49F4-8E51-3BDB3310F470}|BibliotheksverwaltungsGUI\\BibliotheksverwaltungsGUI.csproj|C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\bibliotheksverwaltungsgui\\vobs\\buchvob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2A2848-FE2D-49F4-8E51-3BDB3310F470}|BibliotheksverwaltungsGUI\\BibliotheksverwaltungsGUI.csproj|solutionrelative:bibliotheksverwaltungsgui\\vobs\\buchvob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2A2848-FE2D-49F4-8E51-3BDB3310F470}|BibliotheksverwaltungsGUI\\BibliotheksverwaltungsGUI.csproj|c:\\users\\it072521\\klausur\\cshar_it0725_klausur\\klausur0.2\\bibliotheksverwaltungsgui\\vobs\\ausleihervob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2A2848-FE2D-49F4-8E51-3BDB3310F470}|BibliotheksverwaltungsGUI\\BibliotheksverwaltungsGUI.csproj|solutionrelative:bibliotheksverwaltungsgui\\vobs\\ausleihervob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDEFF0-61DD-494D-9521-76E72D9E37C8}|Bibliotheksverwaltung\\BibliotheksverwaltungDTOs.csproj|c:\\users\\it072521\\klausur\\cshar_it0725_klausur\\klausur0.2\\bibliotheksverwaltung\\dtos\\ausleiherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDEFF0-61DD-494D-9521-76E72D9E37C8}|Bibliotheksverwaltung\\BibliotheksverwaltungDTOs.csproj|solutionrelative:bibliotheksverwaltung\\dtos\\ausleiherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E4B134F-40D5-49DB-9C9C-CE75F737CC70}|BibliotheksverwaltungsWCFServer\\BibliotheksverwaltungsWCFServer.csproj|C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\bibliotheksverwaltungswcfserver\\appservice\\buchappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E4B134F-40D5-49DB-9C9C-CE75F737CC70}|BibliotheksverwaltungsWCFServer\\BibliotheksverwaltungsWCFServer.csproj|solutionrelative:bibliotheksverwaltungswcfserver\\appservice\\buchappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{214EE955-8656-453E-900C-D967A3C25BC9}|BibliotheksverwaltungInterface\\BibliotheksverwaltungInterface.csproj|C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\bibliotheksverwaltunginterface\\contracts\\ibibliothekswcfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{214EE955-8656-453E-900C-D967A3C25BC9}|BibliotheksverwaltungInterface\\BibliotheksverwaltungInterface.csproj|solutionrelative:bibliotheksverwaltunginterface\\contracts\\ibibliothekswcfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDEFF0-61DD-494D-9521-76E72D9E37C8}|Bibliotheksverwaltung\\BibliotheksverwaltungDTOs.csproj|C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\bibliotheksverwaltung\\dtos\\buchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDEFF0-61DD-494D-9521-76E72D9E37C8}|Bibliotheksverwaltung\\BibliotheksverwaltungDTOs.csproj|solutionrelative:bibliotheksverwaltung\\dtos\\buchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2A2848-FE2D-49F4-8E51-3BDB3310F470}|BibliotheksverwaltungsGUI\\BibliotheksverwaltungsGUI.csproj|C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\bibliotheksverwaltungsgui\\modells\\buchmodell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2A2848-FE2D-49F4-8E51-3BDB3310F470}|BibliotheksverwaltungsGUI\\BibliotheksverwaltungsGUI.csproj|solutionrelative:bibliotheksverwaltungsgui\\modells\\buchmodell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDEFF0-61DD-494D-9521-76E72D9E37C8}|Bibliotheksverwaltung\\BibliotheksverwaltungDTOs.csproj|C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\bibliotheksverwaltung\\enums\\esprache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDEFF0-61DD-494D-9521-76E72D9E37C8}|Bibliotheksverwaltung\\BibliotheksverwaltungDTOs.csproj|solutionrelative:bibliotheksverwaltung\\enums\\esprache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54BDEFF0-61DD-494D-9521-76E72D9E37C8}|Bibliotheksverwaltung\\BibliotheksverwaltungDTOs.csproj|C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\bibliotheksverwaltung\\enums\\egenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54BDEFF0-61DD-494D-9521-76E72D9E37C8}|Bibliotheksverwaltung\\BibliotheksverwaltungDTOs.csproj|solutionrelative:bibliotheksverwaltung\\enums\\egenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 559,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmBibliothek.cs [Entwurf]",
+              "DocumentMoniker": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsGUI\\FrmBibliothek.cs",
+              "RelativeDocumentMoniker": "BibliotheksverwaltungsGUI\\FrmBibliothek.cs",
+              "ToolTip": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsGUI\\FrmBibliothek.cs [Entwurf]",
+              "RelativeToolTip": "BibliotheksverwaltungsGUI\\FrmBibliothek.cs [Entwurf]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T09:06:56.516Z",
+              "EditorCaption": " [Entwurf]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AusleiherVOB.cs",
+              "DocumentMoniker": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsGUI\\VOBs\\AusleiherVOB.cs",
+              "RelativeDocumentMoniker": "BibliotheksverwaltungsGUI\\VOBs\\AusleiherVOB.cs",
+              "ToolTip": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsGUI\\VOBs\\AusleiherVOB.cs",
+              "RelativeToolTip": "BibliotheksverwaltungsGUI\\VOBs\\AusleiherVOB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T08:47:56.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AusleiherDTO.cs",
+              "DocumentMoniker": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\Bibliotheksverwaltung\\DTOs\\AusleiherDTO.cs",
+              "RelativeDocumentMoniker": "Bibliotheksverwaltung\\DTOs\\AusleiherDTO.cs",
+              "ToolTip": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\Bibliotheksverwaltung\\DTOs\\AusleiherDTO.cs",
+              "RelativeToolTip": "Bibliotheksverwaltung\\DTOs\\AusleiherDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T08:40:23.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AusleiherQueryService.cs",
+              "DocumentMoniker": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsWCFServer\\QueryService\\AusleiherQueryService.cs",
+              "RelativeDocumentMoniker": "BibliotheksverwaltungsWCFServer\\QueryService\\AusleiherQueryService.cs",
+              "ToolTip": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsWCFServer\\QueryService\\AusleiherQueryService.cs",
+              "RelativeToolTip": "BibliotheksverwaltungsWCFServer\\QueryService\\AusleiherQueryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T08:38:09.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BuchAppService.cs",
+              "DocumentMoniker": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsWCFServer\\AppService\\BuchAppService.cs",
+              "RelativeDocumentMoniker": "BibliotheksverwaltungsWCFServer\\AppService\\BuchAppService.cs",
+              "ToolTip": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsWCFServer\\AppService\\BuchAppService.cs",
+              "RelativeToolTip": "BibliotheksverwaltungsWCFServer\\AppService\\BuchAppService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:27:43.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BuchQueryService.cs",
+              "DocumentMoniker": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsWCFServer\\QueryService\\BuchQueryService.cs",
+              "RelativeDocumentMoniker": "BibliotheksverwaltungsWCFServer\\QueryService\\BuchQueryService.cs",
+              "ToolTip": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsWCFServer\\QueryService\\BuchQueryService.cs",
+              "RelativeToolTip": "BibliotheksverwaltungsWCFServer\\QueryService\\BuchQueryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:27:29.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BibliotheksWCFService.cs.cs",
+              "DocumentMoniker": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsWCFServer\\WCFService\\BibliotheksWCFService.cs.cs",
+              "RelativeDocumentMoniker": "BibliotheksverwaltungsWCFServer\\WCFService\\BibliotheksWCFService.cs.cs",
+              "ToolTip": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsWCFServer\\WCFService\\BibliotheksWCFService.cs.cs",
+              "RelativeToolTip": "BibliotheksverwaltungsWCFServer\\WCFService\\BibliotheksWCFService.cs.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAiwBYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:22:13.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmBibliothek.cs",
+              "DocumentMoniker": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsGUI\\FrmBibliothek.cs",
+              "RelativeDocumentMoniker": "BibliotheksverwaltungsGUI\\FrmBibliothek.cs",
+              "ToolTip": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsGUI\\FrmBibliothek.cs",
+              "RelativeToolTip": "BibliotheksverwaltungsGUI\\FrmBibliothek.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAiwFIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:20:41.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BibliothekController.cs",
+              "DocumentMoniker": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsGUI\\Controller\\BibliothekController.cs",
+              "RelativeDocumentMoniker": "BibliotheksverwaltungsGUI\\Controller\\BibliothekController.cs",
+              "ToolTip": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsGUI\\Controller\\BibliothekController.cs",
+              "RelativeToolTip": "BibliotheksverwaltungsGUI\\Controller\\BibliothekController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAAABwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:20:10.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BuchModell.cs",
+              "DocumentMoniker": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsGUI\\Modells\\BuchModell.cs",
+              "RelativeDocumentMoniker": "BibliotheksverwaltungsGUI\\Modells\\BuchModell.cs",
+              "ToolTip": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsGUI\\Modells\\BuchModell.cs",
+              "RelativeToolTip": "BibliotheksverwaltungsGUI\\Modells\\BuchModell.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:19:02.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BuchVOB.cs",
+              "DocumentMoniker": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsGUI\\VOBs\\BuchVOB.cs",
+              "RelativeDocumentMoniker": "BibliotheksverwaltungsGUI\\VOBs\\BuchVOB.cs",
+              "ToolTip": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsGUI\\VOBs\\BuchVOB.cs",
+              "RelativeToolTip": "BibliotheksverwaltungsGUI\\VOBs\\BuchVOB.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowBsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:18:25.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IBibliotheksWCFService.cs",
+              "DocumentMoniker": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungInterface\\Contracts\\IBibliotheksWCFService.cs",
+              "RelativeDocumentMoniker": "BibliotheksverwaltungInterface\\Contracts\\IBibliotheksWCFService.cs",
+              "ToolTip": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungInterface\\Contracts\\IBibliotheksWCFService.cs",
+              "RelativeToolTip": "BibliotheksverwaltungInterface\\Contracts\\IBibliotheksWCFService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:14:49.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "eSprache.cs",
+              "DocumentMoniker": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\Bibliotheksverwaltung\\Enums\\eSprache.cs",
+              "RelativeDocumentMoniker": "Bibliotheksverwaltung\\Enums\\eSprache.cs",
+              "ToolTip": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\Bibliotheksverwaltung\\Enums\\eSprache.cs",
+              "RelativeToolTip": "Bibliotheksverwaltung\\Enums\\eSprache.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:14:10.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "eGenre.cs",
+              "DocumentMoniker": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\Bibliotheksverwaltung\\Enums\\eGenre.cs",
+              "RelativeDocumentMoniker": "Bibliotheksverwaltung\\Enums\\eGenre.cs",
+              "ToolTip": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\Bibliotheksverwaltung\\Enums\\eGenre.cs",
+              "RelativeToolTip": "Bibliotheksverwaltung\\Enums\\eGenre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:13:41.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BuchDTO.cs",
+              "DocumentMoniker": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\Bibliotheksverwaltung\\DTOs\\BuchDTO.cs",
+              "RelativeDocumentMoniker": "Bibliotheksverwaltung\\DTOs\\BuchDTO.cs",
+              "ToolTip": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\Bibliotheksverwaltung\\DTOs\\BuchDTO.cs",
+              "RelativeToolTip": "Bibliotheksverwaltung\\DTOs\\BuchDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:12:14.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BibliothekContext.cs",
+              "DocumentMoniker": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsWCFServer\\Data\\BibliothekContext.cs",
+              "RelativeDocumentMoniker": "BibliotheksverwaltungsWCFServer\\Data\\BibliothekContext.cs",
+              "ToolTip": "C:\\Users\\it072521\\Klausur\\CSHAR_IT0725_Klausur\\Klausur0.2\\BibliotheksverwaltungsWCFServer\\Data\\BibliothekContext.cs",
+              "RelativeToolTip": "BibliotheksverwaltungsWCFServer\\Data\\BibliothekContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:09:25.286Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
